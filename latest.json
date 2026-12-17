@@ -1,6 +1,6 @@
 {
   "repo": "PyrrohX/cb-apps-releases",
-  "updatedAt": "2026-12-17T02:17:04.781Z",
+  "updatedAt": "2026-12-17T02:29:39.501Z",
   "apps": {
     "suite": {
       "name": "CB Suite",
@@ -15,14 +15,14 @@
     },
     "dashboard": {
       "name": "CB Dashboard",
-      "version": "1.0.6",
-      "file": "CB-Dashboard-Setup-1.0.6.exe",
-      "url": "https://github.com/PyrrohX/cb-apps-releases/releases/download/dashboard-v1.0.6/CB-Dashboard-Setup-1.0.6.exe",
-      "size": 82253874,
-      "sha256": "762ca4c4a58f0024bf02caac37d33af1f27ab7f8399d2f63c41804d175bdba9f",
-      "notes": "Snow board: checks Aspire every 30 seconds, and TVs share one read. Routes nobody has started are listed under Scheduled only. Area-first route names like Holland Salt Route are grouped correctly, and a crew's time only counts on the route it was logged on. On days with no snow work it no longer shows the last storm.",
-      "releasedAt": "2026-12-17T02:17:05.616Z",
-      "releaseUrl": "https://github.com/PyrrohX/cb-apps-releases/releases/tag/dashboard-v1.0.6"
+      "version": "1.0.7",
+      "file": "CB-Dashboard-Setup-1.0.7.exe",
+      "url": "https://github.com/PyrrohX/cb-apps-releases/releases/download/dashboard-v1.0.7/CB-Dashboard-Setup-1.0.7.exe",
+      "size": 82255095,
+      "sha256": "d37abc392b8fd86b4a59e83deb0b664b0d1fffd92ae688e1fd8a9ea4e6cc35f9",
+      "notes": "Lawn care routes: a ticket left running in Aspire Mobile no longer keeps a route in progress, and a route with stops left but no activity for 90 minutes says Stopped, with the time and how many stops are not done.",
+      "releasedAt": "2026-12-17T02:29:40.342Z",
+      "releaseUrl": "https://github.com/PyrrohX/cb-apps-releases/releases/tag/dashboard-v1.0.7"
     },
     "requests": {
       "name": "Equipment Requests - Aspire",
