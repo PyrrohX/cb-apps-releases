@@ -12,11 +12,11 @@ Installers for the Christian Brothers Lawncare & Outdoor Services apps, which wo
 
 ---
 
-### <img src="icons/dashboard.png" width="40" align="center"> CB Dashboard — 1.0.7
+### <img src="icons/dashboard.png" width="40" align="center"> CB Dashboard — 1.0.8
 
 *The office TVs.* Route completion, the snow event board, the weather board, shop status and the welcome wall on every office TV — live from Aspire, with themes, layouts and per-screen settings.
 
-**[Download the installer](https://github.com/PyrrohX/cb-apps-releases/releases/download/dashboard-v1.0.7/CB-Dashboard-Setup-1.0.7.exe)** (78 MB) · released December 17, 2026 · [release notes](https://github.com/PyrrohX/cb-apps-releases/releases/tag/dashboard-v1.0.7)
+**[Download the installer](https://github.com/PyrrohX/cb-apps-releases/releases/download/dashboard-v1.0.8/CB-Dashboard-Setup-1.0.8.exe)** (78 MB) · released December 17, 2026 · [release notes](https://github.com/PyrrohX/cb-apps-releases/releases/tag/dashboard-v1.0.8)
 
 ### <img src="icons/requests.png" width="40" align="center"> Equipment Requests - Aspire — 1.0.5
 
