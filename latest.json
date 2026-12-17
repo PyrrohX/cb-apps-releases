@@ -1,6 +1,6 @@
 {
   "repo": "PyrrohX/cb-apps-releases",
-  "updatedAt": "2026-12-17T02:29:39.501Z",
+  "updatedAt": "2026-12-17T02:50:19.812Z",
   "apps": {
     "suite": {
       "name": "CB Suite",
@@ -15,14 +15,14 @@
     },
     "dashboard": {
       "name": "CB Dashboard",
-      "version": "1.0.7",
-      "file": "CB-Dashboard-Setup-1.0.7.exe",
-      "url": "https://github.com/PyrrohX/cb-apps-releases/releases/download/dashboard-v1.0.7/CB-Dashboard-Setup-1.0.7.exe",
-      "size": 82255095,
-      "sha256": "d37abc392b8fd86b4a59e83deb0b664b0d1fffd92ae688e1fd8a9ea4e6cc35f9",
-      "notes": "Lawn care routes: a ticket left running in Aspire Mobile no longer keeps a route in progress, and a route with stops left but no activity for 90 minutes says Stopped, with the time and how many stops are not done.",
-      "releasedAt": "2026-12-17T02:29:40.342Z",
-      "releaseUrl": "https://github.com/PyrrohX/cb-apps-releases/releases/tag/dashboard-v1.0.7"
+      "version": "1.0.8",
+      "file": "CB-Dashboard-Setup-1.0.8.exe",
+      "url": "https://github.com/PyrrohX/cb-apps-releases/releases/download/dashboard-v1.0.8/CB-Dashboard-Setup-1.0.8.exe",
+      "size": 82255841,
+      "sha256": "c5b5857b8818fe2566f32d4d0c635319e87c7025594f14b9b4c5ad7028f5d1da",
+      "notes": "Snow board: a ticket left running in Aspire Mobile no longer keeps a stop in progress, and a route with stops left but no activity for 90 minutes says Stopped with the time, in red.",
+      "releasedAt": "2026-12-17T02:50:20.646Z",
+      "releaseUrl": "https://github.com/PyrrohX/cb-apps-releases/releases/tag/dashboard-v1.0.8"
     },
     "requests": {
       "name": "Equipment Requests - Aspire",
